@@ -64,6 +64,8 @@ int main() {
 				}
 				std::cout << "Introduceti lungimea caramizii: ";
 				std::cin >> l;
+				Zid2D_Fix(lungime, latime, l, 0);
+				break;
 			}
 			case 3: {
 				unsigned int lungime, latime, h;
@@ -79,6 +81,8 @@ int main() {
 				}
 				std::cout << "Introduceti latimea caramizii: ";
 				std::cin >> h;
+				Zid2D_Fix(lungime, latime, 0, h);
+				break;
 			}
 			case 4: {
 				unsigned int lungime, latime, l, h;
@@ -96,6 +100,8 @@ int main() {
 				std::cin >> l;
 				std::cout << "Introduceti latimea caramizii: ";
 				std::cin >> h;
+				Zid2D_Fix(lungime, latime, l, h);
+				break;
 			}
 			default: {
 				std::cout << "Varianta aleasa nu este valida." << std::endl;
